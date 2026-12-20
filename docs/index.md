@@ -12,7 +12,7 @@ This is a personal reference for reviewing professional experience, projects, ha
   </div>
   <div class="progress-card">
     <h3>Projects</h3>
-    <p><span class="status-ready">6 projects added</span></p>
+    <p><span class="status-ready">7 projects added</span></p>
     <p>Each project has its own page, ready for explanations and interview questions.</p>
   </div>
   <div class="progress-card">
@@ -32,7 +32,7 @@ This is a personal reference for reviewing professional experience, projects, ha
 - A dedicated public GitHub repository was created.
 - Company names were replaced by role-based labels.
 - Hackathons use recognisable coded names.
-- Six portfolio projects were organised.
+- Seven portfolio projects were organised.
 - Git identity was scoped to `sres54-s` for this repository.
 - The website structure and automatic GitHub Pages deployment were added.
 

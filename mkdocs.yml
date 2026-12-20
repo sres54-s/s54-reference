@@ -47,6 +47,7 @@ nav:
       - Earlier Accounting: experience/early-accounting.md
   - Projects:
       - Overview: projects/index.md
+      - BullsNexa AI: projects/bullsnexa-ai.md
       - ARCHON: projects/archon.md
       - CFOAI: projects/cfoai.md
       - Earthquake Detection: projects/earthquake-detection.md

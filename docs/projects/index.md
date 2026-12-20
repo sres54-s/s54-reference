@@ -1,9 +1,10 @@
 # Projects
 
-Six portfolio projects are organised here. Each page will grow into a reusable interview reference.
+Seven portfolio projects are organised here. Each page will grow into a reusable interview reference.
 
 | Project | Page | Detailed explanation |
 | --- | --- | --- |
+| BullsNexa AI | Ready | Pending |
 | ARCHON | Ready | Pending |
 | CFOAI | Ready | Pending |
 | Earthquake Building Detection | Ready | Pending |
