@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">End-to-end computer vision workflow</title>
+  <desc id="desc">A seven-step pipeline from annotation through deployment preparation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#eef2ff"/><stop offset="1" stop-color="#ecfeff"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1200" height="250" rx="24" fill="url(#bg)"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g fill="#fff" stroke="#3157d5" stroke-width="2">
+      <rect x="35" y="75" width="135" height="95" rx="16"/><rect x="200" y="75" width="135" height="95" rx="16"/>
+      <rect x="365" y="75" width="135" height="95" rx="16"/><rect x="530" y="75" width="135" height="95" rx="16"/>
+      <rect x="695" y="75" width="135" height="95" rx="16"/><rect x="860" y="75" width="135" height="95" rx="16"/>
+      <rect x="1025" y="75" width="140" height="95" rx="16"/>
+    </g>
+    <g fill="none" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M170 122 H195"/><path d="M335 122 H360"/><path d="M500 122 H525"/><path d="M665 122 H690"/>
+      <path d="M830 122 H855"/><path d="M995 122 H1020"/>
+    </g>
+    <g fill="#172554" font-size="16" font-weight="700">
+      <text x="102" y="115">Annotation</text><text x="102" y="138">in CVAT</text>
+      <text x="267" y="115">Quality</text><text x="267" y="138">Control</text>
+      <text x="432" y="115">Dataset</text><text x="432" y="138">Validation</text>
+      <text x="597" y="115">YOLO → COCO</text><text x="597" y="138">Conversion</text>
+      <text x="762" y="115">Model</text><text x="762" y="138">Training</text>
+      <text x="927" y="115">Evaluation &amp;</text><text x="927" y="138">Iteration</text>
+      <text x="1095" y="115">ONNX &amp;</text><text x="1095" y="138">Inference Prep</text>
+    </g>
+  </g>
+</svg>

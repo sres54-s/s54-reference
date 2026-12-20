@@ -41,7 +41,15 @@ nav:
   - Home: index.md
   - Experience:
       - Overview: experience/index.md
-      - ML Engineer: experience/ml-engineer.md
+      - ML Engineer:
+          - Overview: experience/ml-engineer.md
+          - Annotation & Quality: experience/ml-engineer/annotation-quality.md
+          - Dataset Pipeline: experience/ml-engineer/dataset-pipeline.md
+          - YOLO Training: experience/ml-engineer/yolo-training.md
+          - RF-DETR Training: experience/ml-engineer/rfdetr-training.md
+          - Experiments & Results: experience/ml-engineer/experiments-results.md
+          - Metrics & Troubleshooting: experience/ml-engineer/metrics-troubleshooting.md
+          - Deployment & Interview Guide: experience/ml-engineer/deployment-interview.md
       - Accountant: experience/accountant.md
       - Auditor: experience/auditor.md
       - Earlier Accounting: experience/early-accounting.md
