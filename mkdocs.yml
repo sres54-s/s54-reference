@@ -1,0 +1,65 @@
+site_name: S54 Reference
+site_description: Personal reference for experience, projects, hackathons, and interview preparation.
+site_url: https://sres54-s.github.io/s54-reference/
+repo_url: https://github.com/sres54-s/s54-reference
+repo_name: sres54-s/s54-reference
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Experience:
+      - Overview: experience/index.md
+      - ML Engineer: experience/ml-engineer.md
+      - Accountant: experience/accountant.md
+      - Auditor: experience/auditor.md
+      - Earlier Accounting: experience/early-accounting.md
+  - Projects:
+      - Overview: projects/index.md
+      - ARCHON: projects/archon.md
+      - CFOAI: projects/cfoai.md
+      - Earthquake Detection: projects/earthquake-detection.md
+      - NeuralBTC: projects/neuralbtc.md
+      - Auralis: projects/auralis.md
+      - Pilot Flight Agent: projects/pilot-flight-agent.md
+  - Hackathons:
+      - Overview: hackathons/index.md
+      - CIVIC-360: hackathons/civic-360.md
+      - ENGAGE-ONYX: hackathons/engage-onyx.md
+
+extra:
+  generator: false
+
+extra_css:
+  - stylesheets/extra.css

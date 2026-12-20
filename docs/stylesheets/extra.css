@@ -1,0 +1,31 @@
+:root {
+  --md-primary-fg-color: #3157d5;
+}
+
+.progress-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.progress-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: var(--md-default-bg-color);
+}
+
+.progress-card h3 {
+  margin-top: 0;
+}
+
+.status-ready {
+  color: #14804a;
+  font-weight: 700;
+}
+
+.status-next {
+  color: #a15c00;
+  font-weight: 700;
+}
