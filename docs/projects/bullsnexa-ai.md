@@ -23,7 +23,7 @@ The technical handbook is designed for interview preparation. It covers the prod
 11. [Design Patterns & Engineering Trade-offs](bullsnexa-ai/11-patterns-tradeoffs.md)
 12. [Build an AI Agent from Scratch](bullsnexa-ai/12-agent-from-scratch.md)
 
-## Part 2 — Project Deep Dive & Interview Presentation
+## Part 2 — Interview for AI Developer
 
 1. [Business Problem](bullsnexa-ai/part2/01-business-problem.md)
 2. [Product Value](bullsnexa-ai/part2/02-product-value.md)
@@ -33,6 +33,10 @@ The technical handbook is designed for interview preparation. It covers the prod
 6. [Trade-offs & Challenges](bullsnexa-ai/part2/06-tradeoffs-challenges.md)
 7. [Evaluation & Results](bullsnexa-ai/part2/07-evaluation-results.md)
 8. [Future Improvements](bullsnexa-ai/part2/08-future-improvements.md)
+9. [AI System Design from Zero](bullsnexa-ai/part2/09-system-design-from-scratch.md)
+10. [Node.js & TypeScript Interview Essentials](bullsnexa-ai/part2/10-nodejs-typescript-interview.md)
+11. [Database — Technical Interview](bullsnexa-ai/part2/11-database-interview.md)
+12. [RAG Fundamentals — Technical Interview](bullsnexa-ai/part2/12-rag-fundamentals-interview.md)
 
 !!! info "Public-safe scope"
     The handbook uses synthetic examples and clearly separates documented implementation facts from educational examples and possible production improvements.

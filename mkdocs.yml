@@ -70,7 +70,7 @@ nav:
               - "10 · Testing, Evaluations & Deployment": projects/bullsnexa-ai/10-testing-deployment.md
               - "11 · Patterns & Engineering Trade-offs": projects/bullsnexa-ai/11-patterns-tradeoffs.md
               - "12 · Build an Agent from Scratch": projects/bullsnexa-ai/12-agent-from-scratch.md
-          - Part 2 — Project Deep Dive:
+          - Part 2 — Interview for AI Developer:
               - "01 · Business Problem": projects/bullsnexa-ai/part2/01-business-problem.md
               - "02 · Product Value": projects/bullsnexa-ai/part2/02-product-value.md
               - "03 · User Journey": projects/bullsnexa-ai/part2/03-user-journey.md
@@ -79,6 +79,10 @@ nav:
               - "06 · Trade-offs & Challenges": projects/bullsnexa-ai/part2/06-tradeoffs-challenges.md
               - "07 · Evaluation & Results": projects/bullsnexa-ai/part2/07-evaluation-results.md
               - "08 · Future Improvements": projects/bullsnexa-ai/part2/08-future-improvements.md
+              - "09 · AI System Design from Zero": projects/bullsnexa-ai/part2/09-system-design-from-scratch.md
+              - "10 · Node.js & TypeScript Interview": projects/bullsnexa-ai/part2/10-nodejs-typescript-interview.md
+              - "11 · Database Technical Interview": projects/bullsnexa-ai/part2/11-database-interview.md
+              - "12 · RAG Fundamentals Interview": projects/bullsnexa-ai/part2/12-rag-fundamentals-interview.md
       - ARCHON: projects/archon.md
       - CFOAI: projects/cfoai.md
       - Earthquake Detection: projects/earthquake-detection.md

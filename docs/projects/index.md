@@ -4,7 +4,7 @@ Seven portfolio projects are organised here. Each page will grow into a reusable
 
 | Project | Page | Detailed explanation |
 | --- | --- | --- |
-| BullsNexa AI | Ready | Parts 1–2 published — 20 chapters |
+| BullsNexa AI | Ready | Parts 1–2 prepared — 24 chapters |
 | ARCHON | Ready | Pending |
 | CFOAI | Ready | Pending |
 | Earthquake Building Detection | Ready | Pending |
