@@ -4,85 +4,104 @@ Seven portfolio projects are organised here. The tree below places each project 
 
 ## AI Complete Tree Map — Project Placement
 
-!!! info "How to read the tree"
-    Project names appear **in parentheses** beside the relevant concept. A project may appear in more than one branch because real AI systems combine models, agents, automation, and engineering.
+Project names appear in parentheses beside the relevant concept.
 
-```mermaid
-flowchart TB
-    AI["Artificial Intelligence — AI"]
-
-    AI --> SYM["Symbolic AI / Rule-Based Systems"]
-    SYM --> SYM1["Expert Systems"]
-    SYM --> SYM2["IF–THEN Rules"]
-    SYM --> SYM3["Logic & Reasoning"]
-    SYM --> SYM4["Search & Planning"]
-
-    AI --> ML["Machine Learning — ML"]
-    ML --> TML["Traditional Machine Learning"]
-    TML --> SL["Supervised Learning"]
-    SL --> SLA["Linear Regression · Logistic Regression<br/>Decision Trees · Random Forest<br/>XGBoost · SVM"]
-    TML --> UL["Unsupervised Learning"]
-    UL --> ULA["K-Means · DBSCAN · PCA"]
-    ML --> RL["Reinforcement Learning"]
-    RL --> RLA["Q-Learning · Deep Reinforcement Learning"]
-
-    ML --> DL["Deep Learning — DL"]
-    DL --> ANN["Neural Networks — ANN"]
-    DL --> CNN["CNN (Auralis)"]
-    CNN --> IC["Image Classification"]
-    CNN --> OD["Object Detection — YOLO<br/>(Earthquake Building Detection)"]
-    DL --> SEQ["RNN / LSTM / GRU"]
-    SEQ --> SD["Sequential Data (NeuralBTC)"]
-    DL --> AE["Autoencoders"]
-    DL --> DM["Diffusion Models"]
-    DL --> TR["Transformers"]
-    TR --> BERT["Encoder Models — BERT"]
-    TR --> T5["Encoder–Decoder Models — T5"]
-    TR --> LLM["Large Language Models — LLMs"]
-    LLM --> LLMS["GPT · Claude · Gemini · Llama"]
-
-    AI --> APP["AI Applications & Architectures"]
-    APP --> GEN["Generative AI — GenAI"]
-    GEN --> TEXT["Text Generation<br/>(BullsNexa AI, ARCHON, CFOAI)"]
-    GEN --> IMAGE["Image Generation"]
-    GEN --> CODE["Code Generation"]
-
-    APP --> RAG["RAG Systems (CFOAI)"]
-    RAG --> RAG1["Document Processing · Chunking · Embeddings"]
-    RAG --> RAG2["Vector Databases · Keyword Search — BM25"]
-    RAG --> RAG3["Semantic Search · Hybrid Search · GraphRAG"]
-
-    APP --> AG["AI Agents<br/>(BullsNexa AI, ARCHON, PILOT AI)"]
-    AG --> PLAN["Planning & Reasoning (PILOT AI)"]
-    AG --> TOOL["Tool Calling (BullsNexa AI, PILOT AI)"]
-    AG --> ORCH["Orchestration<br/>(BullsNexa AI, ARCHON, PILOT AI)"]
-    AG --> STATE["State Management<br/>(BullsNexa AI, ARCHON, PILOT AI)"]
-    AG --> HITL["Human-in-the-Loop<br/>(BullsNexa AI, ARCHON, PILOT AI)"]
-    AG --> MULTI["Multi-Agent Systems<br/>(ARCHON, PILOT AI)"]
-
-    APP --> AUTO["AI Automation<br/>(BullsNexa AI, ARCHON, PILOT AI)"]
-    AUTO --> BIZ["Business Workflows<br/>(BullsNexa AI, ARCHON)"]
-    AUTO --> API["API Integrations<br/>(BullsNexa AI, ARCHON, PILOT AI)"]
-    AUTO --> IDP["Intelligent Document Processing (CFOAI)"]
-
-    AI --> ENG["AI Engineering"]
-    ENG --> SWE["Software Engineering"]
-    ENG --> BACK["Backend & APIs"]
-    ENG --> DB["Databases"]
-    ENG --> MODEL["Model Integration"]
-    ENG --> TEST["Evaluation & Testing"]
-    ENG --> SEC["Security & Guardrails"]
-    ENG --> CICD["Docker & CI/CD"]
-    ENG --> CLOUD["Cloud Deployment"]
-    ENG --> OBS["Monitoring & Observability"]
-    ENG --> OPS["MLOps / LLMOps"]
-
-    classDef root fill:#3157d5,color:#fff,stroke:#1e3a8a,stroke-width:2px;
-    classDef branch fill:#e8eefc,color:#172554,stroke:#3157d5,stroke-width:1.5px;
-    classDef project fill:#f3e8ff,color:#4c1d95,stroke:#8b5cf6,stroke-width:2px;
-    class AI root;
-    class SYM,ML,DL,APP,ENG branch;
-    class CNN,OD,SD,TEXT,RAG,AG,PLAN,TOOL,ORCH,STATE,HITL,MULTI,AUTO,BIZ,API,IDP project;
+```text
+Artificial Intelligence (AI)
+│
+├── Symbolic AI / Rule-Based Systems
+│   ├── Expert Systems
+│   ├── IF-THEN Rules
+│   ├── Logic & Reasoning
+│   └── Search & Planning
+│
+├── Machine Learning (ML)
+│   │
+│   ├── Traditional Machine Learning
+│   │   ├── Supervised Learning
+│   │   │   ├── Linear Regression
+│   │   │   ├── Logistic Regression
+│   │   │   ├── Decision Trees
+│   │   │   ├── Random Forest
+│   │   │   ├── XGBoost
+│   │   │   └── SVM
+│   │   │
+│   │   └── Unsupervised Learning
+│   │       ├── K-Means Clustering
+│   │       ├── DBSCAN
+│   │       └── PCA
+│   │
+│   ├── Reinforcement Learning
+│   │   ├── Q-Learning
+│   │   └── Deep Reinforcement Learning
+│   │
+│   └── Deep Learning (DL)
+│       ├── Neural Networks (ANN)
+│       ├── CNN (Auralis)
+│       │   ├── Image Classification
+│       │   └── Object Detection - YOLO
+│       │       (Earthquake Building Detection)
+│       ├── RNN / LSTM / GRU
+│       │   └── Sequential Data (NeuralBTC)
+│       ├── Autoencoders
+│       ├── Diffusion Models
+│       └── Transformers
+│           ├── Encoder Models (BERT)
+│           ├── Encoder-Decoder Models (T5)
+│           └── Large Language Models (LLMs)
+│               ├── GPT
+│               ├── Claude
+│               ├── Gemini
+│               └── Llama
+│
+├── AI Applications & Architectures
+│   │
+│   ├── Generative AI (GenAI)
+│   │   ├── Text Generation
+│   │   │   (BullsNexa AI, ARCHON, CFOAI)
+│   │   ├── Image Generation
+│   │   └── Code Generation
+│   │
+│   ├── RAG Systems (CFOAI)
+│   │   ├── Document Processing
+│   │   ├── Chunking
+│   │   ├── Embeddings
+│   │   ├── Vector Databases
+│   │   ├── Keyword Search (BM25)
+│   │   ├── Semantic Search
+│   │   ├── Hybrid Search
+│   │   └── GraphRAG
+│   │
+│   ├── AI Agents
+│   │   (BullsNexa AI, ARCHON, PILOT AI)
+│   │   ├── Planning & Reasoning (PILOT AI)
+│   │   ├── Tool Calling (BullsNexa AI, PILOT AI)
+│   │   ├── Orchestration
+│   │   │   (BullsNexa AI, ARCHON, PILOT AI)
+│   │   ├── State Management
+│   │   │   (BullsNexa AI, ARCHON, PILOT AI)
+│   │   ├── Human-in-the-Loop
+│   │   │   (BullsNexa AI, ARCHON, PILOT AI)
+│   │   └── Multi-Agent Systems (ARCHON, PILOT AI)
+│   │
+│   └── AI Automation
+│       (BullsNexa AI, ARCHON, PILOT AI)
+│       ├── Business Workflows (BullsNexa AI, ARCHON)
+│       ├── API Integrations
+│       │   (BullsNexa AI, ARCHON, PILOT AI)
+│       └── Intelligent Document Processing (CFOAI)
+│
+└── AI Engineering
+    ├── Software Engineering
+    ├── Backend & APIs
+    ├── Databases
+    ├── Model Integration
+    ├── Evaluation & Testing
+    ├── Security & Guardrails
+    ├── Docker & CI/CD
+    ├── Cloud Deployment
+    ├── Monitoring & Observability
+    └── MLOps / LLMOps
 ```
 
 ### Project-to-branch summary
