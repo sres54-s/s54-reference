@@ -23,5 +23,16 @@ The technical handbook is designed for interview preparation. It covers the prod
 11. [Design Patterns & Engineering Trade-offs](bullsnexa-ai/11-patterns-tradeoffs.md)
 12. [Build an AI Agent from Scratch](bullsnexa-ai/12-agent-from-scratch.md)
 
+## Part 2 — Project Deep Dive & Interview Presentation
+
+1. [Business Problem](bullsnexa-ai/part2/01-business-problem.md)
+2. [Product Value](bullsnexa-ai/part2/02-product-value.md)
+3. [User Journey](bullsnexa-ai/part2/03-user-journey.md)
+4. [Technical Architecture](bullsnexa-ai/part2/04-technical-architecture.md)
+5. [Engineering Decisions](bullsnexa-ai/part2/05-engineering-decisions.md)
+6. [Trade-offs & Challenges](bullsnexa-ai/part2/06-tradeoffs-challenges.md)
+7. [Evaluation & Results](bullsnexa-ai/part2/07-evaluation-results.md)
+8. [Future Improvements](bullsnexa-ai/part2/08-future-improvements.md)
+
 !!! info "Public-safe scope"
     The handbook uses synthetic examples and clearly separates documented implementation facts from educational examples and possible production improvements.

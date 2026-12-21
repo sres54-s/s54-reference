@@ -70,6 +70,15 @@ nav:
               - "10 · Testing, Evaluations & Deployment": projects/bullsnexa-ai/10-testing-deployment.md
               - "11 · Patterns & Engineering Trade-offs": projects/bullsnexa-ai/11-patterns-tradeoffs.md
               - "12 · Build an Agent from Scratch": projects/bullsnexa-ai/12-agent-from-scratch.md
+          - Part 2 — Project Deep Dive:
+              - "01 · Business Problem": projects/bullsnexa-ai/part2/01-business-problem.md
+              - "02 · Product Value": projects/bullsnexa-ai/part2/02-product-value.md
+              - "03 · User Journey": projects/bullsnexa-ai/part2/03-user-journey.md
+              - "04 · Technical Architecture": projects/bullsnexa-ai/part2/04-technical-architecture.md
+              - "05 · Engineering Decisions": projects/bullsnexa-ai/part2/05-engineering-decisions.md
+              - "06 · Trade-offs & Challenges": projects/bullsnexa-ai/part2/06-tradeoffs-challenges.md
+              - "07 · Evaluation & Results": projects/bullsnexa-ai/part2/07-evaluation-results.md
+              - "08 · Future Improvements": projects/bullsnexa-ai/part2/08-future-improvements.md
       - ARCHON: projects/archon.md
       - CFOAI: projects/cfoai.md
       - Earthquake Detection: projects/earthquake-detection.md
