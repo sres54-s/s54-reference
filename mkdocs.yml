@@ -87,7 +87,24 @@ nav:
               - "10 · Node.js & TypeScript Interview": projects/bullsnexa-ai/part2/10-nodejs-typescript-interview.md
               - "11 · Database Technical Interview": projects/bullsnexa-ai/part2/11-database-interview.md
               - "12 · RAG Fundamentals Interview": projects/bullsnexa-ai/part2/12-rag-fundamentals-interview.md
-      - ARCHON: projects/archon.md
+      - ARCHON:
+          - Overview: projects/archon.md
+          - AI Developer:
+              - Study Guide: 'projects/archon/AI Developer/index.md'
+              - "01 · Product & Verified Scope": 'projects/archon/AI Developer/01-product-scope.md'
+              - "02 · Actual Five-Stage Architecture": 'projects/archon/AI Developer/02-five-stage-architecture.md'
+              - "03 · Orchestration & End-to-End Workflow": 'projects/archon/AI Developer/03-orchestration-workflow.md'
+              - "04 · Parallelism & Partial Failures": 'projects/archon/AI Developer/04-parallelism-failures.md'
+              - "05 · Data Contracts & Structured Output": 'projects/archon/AI Developer/05-data-contracts.md'
+              - "06 · Integrations & Tool Use": 'projects/archon/AI Developer/06-integrations-tool-use.md'
+              - "07 · Email Review, HITL & Send Safety": 'projects/archon/AI Developer/07-email-review-approval.md'
+              - "08 · Prompt Injection & Security": 'projects/archon/AI Developer/08-prompt-injection-security.md'
+              - "09 · Prisma/Turso & State": 'projects/archon/AI Developer/09-database-state.md'
+              - "10 · Observability & Error Handling": 'projects/archon/AI Developer/10-observability-errors.md'
+              - "11 · Testing & Evaluations": 'projects/archon/AI Developer/11-testing-evaluations.md'
+              - "12 · Scalability & Production Design": 'projects/archon/AI Developer/12-scalability-production.md'
+              - "13 · ARCHON vs BullsNexa vs PILOT AI": 'projects/archon/AI Developer/13-project-comparison.md'
+              - "14 · Interview Questions": 'projects/archon/AI Developer/14-interview-questions.md'
       - CFOAI: projects/cfoai.md
       - Earthquake Detection: projects/earthquake-detection.md
       - NeuralBTC: projects/neuralbtc.md
