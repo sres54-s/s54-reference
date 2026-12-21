@@ -55,7 +55,21 @@ nav:
       - Earlier Accounting: experience/early-accounting.md
   - Projects:
       - Overview: projects/index.md
-      - BullsNexa AI: projects/bullsnexa-ai.md
+      - BullsNexa AI:
+          - Overview: projects/bullsnexa-ai.md
+          - Part 1 — Technical Learning:
+              - "01 · Business Problem & Product Thinking": projects/bullsnexa-ai/01-business-product.md
+              - "02 · System Design & Architecture": projects/bullsnexa-ai/02-system-design.md
+              - "03 · Backend Engineering": projects/bullsnexa-ai/03-backend.md
+              - "04 · LLM Fundamentals & Tool Calling": projects/bullsnexa-ai/04-llm-tools.md
+              - "05 · Agent Architecture & Orchestration": projects/bullsnexa-ai/05-agent-orchestration.md
+              - "06 · Business Tools & Decision Engine": projects/bullsnexa-ai/06-business-tools.md
+              - "07 · Security, Guardrails & Reliability": projects/bullsnexa-ai/07-security.md
+              - "08 · Database, Persistence & Approval": projects/bullsnexa-ai/08-database-approval.md
+              - "09 · Frontend & End-to-End Workflow": projects/bullsnexa-ai/09-frontend-workflow.md
+              - "10 · Testing, Evaluations & Deployment": projects/bullsnexa-ai/10-testing-deployment.md
+              - "11 · Patterns & Engineering Trade-offs": projects/bullsnexa-ai/11-patterns-tradeoffs.md
+              - "12 · Build an Agent from Scratch": projects/bullsnexa-ai/12-agent-from-scratch.md
       - ARCHON: projects/archon.md
       - CFOAI: projects/cfoai.md
       - Earthquake Detection: projects/earthquake-detection.md
