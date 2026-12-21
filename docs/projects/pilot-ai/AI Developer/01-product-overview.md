@@ -15,7 +15,7 @@ PILOT AI is a flight-search and booking-assistance **prototype**. Its purpose is
 ### User Journey — Verified Flow
 
 ```mermaid
-flowchart LR
+flowchart TD
  A[User request] --> B[Authenticated chat]
  B --> C[Extract travel details]
  C --> D{Enough information?}
