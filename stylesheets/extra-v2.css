@@ -1,0 +1,117 @@
+:root {
+  --md-primary-fg-color: #3157d5;
+}
+
+.progress-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.progress-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: var(--md-default-bg-color);
+}
+
+.progress-card h3 {
+  margin-top: 0;
+}
+
+.status-ready {
+  color: #14804a;
+  font-weight: 700;
+}
+
+.status-next {
+  color: #a15c00;
+  font-weight: 700;
+}
+
+/* Readable README-style AI tree with one stable color per portfolio project. */
+.ai-project-tree {
+  overflow-x: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.55rem;
+  line-height: 1.58;
+  white-space: pre;
+}
+
+.ai-project-tree code {
+  font-size: 0.78rem;
+}
+
+.tree-project {
+  display: inline-block;
+  padding: 0 0.22rem;
+  border-radius: 0.22rem;
+  font-weight: 800;
+}
+
+.ai-project-tree .project-bullsnexa {
+  color: #006d8f !important;
+  background: rgba(0, 180, 216, 0.16);
+}
+
+.ai-project-tree .project-archon {
+  color: #a41373 !important;
+  background: rgba(181, 23, 158, 0.14);
+}
+
+.ai-project-tree .project-pilot {
+  color: #13795b !important;
+  background: rgba(42, 157, 143, 0.16);
+}
+
+.ai-project-tree .project-cfoai {
+  color: #b54708 !important;
+  background: rgba(231, 111, 81, 0.17);
+}
+
+.ai-project-tree .project-earthquake {
+  color: #b42318 !important;
+  background: rgba(214, 40, 40, 0.14);
+}
+
+.ai-project-tree .project-neuralbtc {
+  color: #946200 !important;
+  background: rgba(234, 179, 8, 0.18);
+}
+
+.ai-project-tree .project-auralis {
+  color: #6b21a8 !important;
+  background: rgba(123, 44, 191, 0.14);
+}
+
+[data-md-color-scheme="slate"] .ai-project-tree .project-bullsnexa { color: #67e8f9 !important; }
+[data-md-color-scheme="slate"] .ai-project-tree .project-archon { color: #f0abfc !important; }
+[data-md-color-scheme="slate"] .ai-project-tree .project-pilot { color: #6ee7b7 !important; }
+[data-md-color-scheme="slate"] .ai-project-tree .project-cfoai { color: #fdba74 !important; }
+[data-md-color-scheme="slate"] .ai-project-tree .project-earthquake { color: #fca5a5 !important; }
+[data-md-color-scheme="slate"] .ai-project-tree .project-neuralbtc { color: #fde047 !important; }
+[data-md-color-scheme="slate"] .ai-project-tree .project-auralis { color: #d8b4fe !important; }
+
+/* Keep architecture diagrams usable on narrow screens without changing their content. */
+.mermaid {
+  max-width: 100%;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .mermaid {
+    text-align: left;
+  }
+
+  .mermaid svg {
+    min-width: 42rem;
+  }
+}
