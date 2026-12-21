@@ -30,7 +30,7 @@ The MVP boundary matters:
 ## User Journey Visualization
 
 ```mermaid
-flowchart LR
+flowchart TD
     U[User enters target] --> Q[Campaign POST]
     Q --> L[Candidate leads]
     L --> R[Research briefs]
