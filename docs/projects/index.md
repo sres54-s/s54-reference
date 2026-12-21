@@ -6,7 +6,7 @@ Seven portfolio projects are organised here. The tree below places each project 
 
 Project names appear in parentheses beside the relevant concept.
 
-```text
+<pre class="ai-project-tree"><code>
 Artificial Intelligence (AI)
 │
 ├── Symbolic AI / Rule-Based Systems
@@ -37,12 +37,12 @@ Artificial Intelligence (AI)
 │   │
 │   └── Deep Learning (DL)
 │       ├── Neural Networks (ANN)
-│       ├── CNN (Auralis)
+│       ├── CNN (<span class="tree-project project-auralis">Auralis</span>)
 │       │   ├── Image Classification
 │       │   └── Object Detection - YOLO
-│       │       (Earthquake Building Detection)
+│       │       (<span class="tree-project project-earthquake">Earthquake Building Detection</span>)
 │       ├── RNN / LSTM / GRU
-│       │   └── Sequential Data (NeuralBTC)
+│       │   └── Sequential Data (<span class="tree-project project-neuralbtc">NeuralBTC</span>)
 │       ├── Autoencoders
 │       ├── Diffusion Models
 │       └── Transformers
@@ -58,11 +58,11 @@ Artificial Intelligence (AI)
 │   │
 │   ├── Generative AI (GenAI)
 │   │   ├── Text Generation
-│   │   │   (BullsNexa AI, ARCHON, CFOAI)
+│   │   │   (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-cfoai">CFOAI</span>)
 │   │   ├── Image Generation
 │   │   └── Code Generation
 │   │
-│   ├── RAG Systems (CFOAI)
+│   ├── RAG Systems (<span class="tree-project project-cfoai">CFOAI</span>)
 │   │   ├── Document Processing
 │   │   ├── Chunking
 │   │   ├── Embeddings
@@ -73,23 +73,23 @@ Artificial Intelligence (AI)
 │   │   └── GraphRAG
 │   │
 │   ├── AI Agents
-│   │   (BullsNexa AI, ARCHON, PILOT AI)
-│   │   ├── Planning & Reasoning (PILOT AI)
-│   │   ├── Tool Calling (BullsNexa AI, PILOT AI)
+│   │   (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
+│   │   ├── Planning & Reasoning (<span class="tree-project project-pilot">PILOT AI</span>)
+│   │   ├── Tool Calling (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-pilot">PILOT AI</span>)
 │   │   ├── Orchestration
-│   │   │   (BullsNexa AI, ARCHON, PILOT AI)
+│   │   │   (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
 │   │   ├── State Management
-│   │   │   (BullsNexa AI, ARCHON, PILOT AI)
+│   │   │   (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
 │   │   ├── Human-in-the-Loop
-│   │   │   (BullsNexa AI, ARCHON, PILOT AI)
-│   │   └── Multi-Agent Systems (ARCHON, PILOT AI)
+│   │   │   (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
+│   │   └── Multi-Agent Systems (<span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
 │   │
 │   └── AI Automation
-│       (BullsNexa AI, ARCHON, PILOT AI)
-│       ├── Business Workflows (BullsNexa AI, ARCHON)
+│       (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
+│       ├── Business Workflows (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>)
 │       ├── API Integrations
-│       │   (BullsNexa AI, ARCHON, PILOT AI)
-│       └── Intelligent Document Processing (CFOAI)
+│       │   (<span class="tree-project project-bullsnexa">BullsNexa AI</span>, <span class="tree-project project-archon">ARCHON</span>, <span class="tree-project project-pilot">PILOT AI</span>)
+│       └── Intelligent Document Processing (<span class="tree-project project-cfoai">CFOAI</span>)
 │
 └── AI Engineering
     ├── Software Engineering
@@ -102,7 +102,7 @@ Artificial Intelligence (AI)
     ├── Cloud Deployment
     ├── Monitoring & Observability
     └── MLOps / LLMOps
-```
+</code></pre>
 
 ### Project-to-branch summary
 
