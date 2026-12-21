@@ -29,3 +29,25 @@
   color: #a15c00;
   font-weight: 700;
 }
+
+/* Keep architecture diagrams usable on narrow screens without changing their content. */
+.mermaid {
+  max-width: 100%;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .mermaid {
+    text-align: left;
+  }
+
+  .mermaid svg {
+    min-width: 42rem;
+  }
+}

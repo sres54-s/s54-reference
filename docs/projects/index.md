@@ -10,4 +10,4 @@ Seven portfolio projects are organised here. Each page will grow into a reusable
 | Earthquake Building Detection | Ready | Pending |
 | NeuralBTC | Ready | Pending |
 | Auralis | Ready | Pending |
-| Pilot Flight Agent | Ready | Pending |
+| Pilot Flight Agent | Ready | AI Developer guide — 13 chapters + overview |

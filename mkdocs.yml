@@ -35,7 +35,11 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 nav:
   - Home: index.md
@@ -88,7 +92,23 @@ nav:
       - Earthquake Detection: projects/earthquake-detection.md
       - NeuralBTC: projects/neuralbtc.md
       - Auralis: projects/auralis.md
-      - Pilot Flight Agent: projects/pilot-flight-agent.md
+      - PILOT AI:
+          - Overview: projects/pilot-flight-agent.md
+          - Interview for AI Developer:
+              - Study Guide: 'projects/pilot-ai/AI Developer/index.md'
+              - "01 · Product Overview & User Journey": 'projects/pilot-ai/AI Developer/01-product-overview.md'
+              - "02 · Technical Architecture & FastAPI": 'projects/pilot-ai/AI Developer/02-architecture-fastapi.md'
+              - "03 · Plan-and-Execute Architecture": 'projects/pilot-ai/AI Developer/03-plan-and-execute.md'
+              - "04 · Dependency Graphs & Scheduling": 'projects/pilot-ai/AI Developer/04-dependencies-scheduling.md'
+              - "05 · Orchestrator, Workers & State": 'projects/pilot-ai/AI Developer/05-orchestration-state.md'
+              - "06 · MCP & Tool Integration": 'projects/pilot-ai/AI Developer/06-mcp-tools.md'
+              - "07 · Reflection, Retry & Replanning": 'projects/pilot-ai/AI Developer/07-reflection-errors.md'
+              - "08 · Approval, Guardrails & Safety": 'projects/pilot-ai/AI Developer/08-approval-security.md'
+              - "09 · PostgreSQL & Multi-Turn State": 'projects/pilot-ai/AI Developer/09-postgresql-multiturn.md'
+              - "10 · Reliability & Observability": 'projects/pilot-ai/AI Developer/10-reliability-observability.md'
+              - "11 · Testing, Evaluations & Results": 'projects/pilot-ai/AI Developer/11-testing-evaluation.md'
+              - "12 · Decisions & Limitations": 'projects/pilot-ai/AI Developer/12-decisions-limitations.md'
+              - "13 · PILOT vs BullsNexa": 'projects/pilot-ai/AI Developer/13-pilot-vs-bullsnexa.md'
   - Hackathons:
       - Overview: hackathons/index.md
       - CIVIC-360: hackathons/civic-360.md
